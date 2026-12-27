@@ -1,0 +1,6 @@
+interface:
+  display_name: "LDA · 计算科学学习教练"
+  short_description: "结合实际表现，衔接数值原理、科学编程、实验和阶段复习"
+  default_prompt: "请使用 $lda:lda 结合我已有的学习记录，从当前卡点接着讲。"
+policy:
+  allow_implicit_invocation: true

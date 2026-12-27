@@ -1,0 +1,4 @@
+.lda/
+__pycache__/
+*.pyc
+/LDA-*.zip

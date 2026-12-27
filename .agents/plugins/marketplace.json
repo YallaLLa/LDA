@@ -1,0 +1,1 @@
+{"name": "lda-single", "plugins": [{"name": "lda", "source": {"source": "local", "path": "./lda"}, "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"}, "category": "Productivity"}]}
